@@ -1,0 +1,16 @@
+X Y K W
+a b c eps
+X
+X KW
+X XWa
+X Xa
+X aK
+X b
+Y XWb
+Y Xb
+K XWa
+K Xa
+K b
+W XWb
+W Xb
+W XbY

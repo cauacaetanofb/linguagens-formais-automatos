@@ -1,0 +1,6 @@
+Variáveis: S
+Terminais: ( ) eps
+Simbolo inicial: S
+Transições:
+S (S)S
+S eps

@@ -1,0 +1,26 @@
+A X Y K W B C D E F
+a b c eps
+A
+A BK
+A KW
+A XB
+A XC
+A b
+X BK
+X KW
+X XB
+X XC
+X b
+Y XD
+Y XE
+K XB
+K XC
+K b
+W XD
+W XE
+W XF
+B a
+C WB
+D b
+E WD
+F DY
